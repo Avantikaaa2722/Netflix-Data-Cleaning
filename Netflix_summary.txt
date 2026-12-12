@@ -1,0 +1,31 @@
+# Netflix Movies and TV Shows – Data Cleaning Summary
+
+**Dataset:** Netflix Movies and TV Shows  
+**Original Records:** 8,807  
+**Original Columns:** 12  
+**Tool Used:** Microsoft Excel
+
+## Data Cleaning Operations Performed
+
+1. **Missing Values:** Identified missing values in six columns. Replaced missing values in Director, Cast, Country, Rating and Duration with "Not Given". Left missing Date Added values blank to avoid adding incorrect information.
+2. **Duplicate Records:** Checked all 12 columns. No duplicate records were found.
+3. **Text Standardization:** Used Excel TRIM formulas to remove unnecessary spaces from text fields.
+4. **Date Formatting:** Standardized Date Added to `dd-mmm-yyyy`.
+5. **Column Names:** Standardized column names using lowercase letters and underscores.
+6. **Data Type Checking:** Checked text, date and numeric columns.
+7. **Final Dataset:** Created separate cleaned Excel and CSV files.
+
+## Missing Value Statistics
+
+- Director: 2,634
+- Cast: 825
+- Country: 831
+- Date Added: 10
+- Rating: 4
+- Duration: 3
+
+**Total missing cells before cleaning: 4,307.**
+
+## Final Result
+
+The cleaned dataset contains 8,807 records and 12 columns. No duplicate records were identified. The original dataset was preserved separately.
